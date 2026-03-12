@@ -77,3 +77,5 @@ with DAG(
 
     # Define the DAG dependency chain
     ingest_raw_data >> dbt_deps >> dbt_run >> dbt_test
+
+# TODO: Add more robust error handling here
