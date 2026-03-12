@@ -71,3 +71,6 @@ The architecture mimics a modern data stack running entirely locally within Dock
   - `dbt_project.yml` & `profiles.yml`: Postgres configuration for dbt.
 - `scripts/init_db.sql`: Database initialization script for Airflow and the warehouse schemas.
 - `data/`: Seed CSV files mapped automatically into the Airflow container.
+
+## Architecture Notes
+Additional architecture documentation to be added here.
