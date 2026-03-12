@@ -16,3 +16,7 @@ logs/
 dbt_warehouse/target/
 dbt_warehouse/dbt_packages/
 dbt_warehouse/logs/
+
+# Editor files
+.vscode/
+.idea/
